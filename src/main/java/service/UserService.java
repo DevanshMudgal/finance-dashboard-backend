@@ -1,0 +1,11 @@
+package com.finance.finance_dashboard.service;
+
+import org.springframework.stereotype.Service;
+
+@Service
+public class UserService {
+
+    public String getUsers() {
+        return "User list";
+    }
+}
